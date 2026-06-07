@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anirudh Jaju — Portfolio Website
 
-## Getting Started
+Personal portfolio site built with Next.js and Tailwind CSS.
 
-First, run the development server:
+**Location:** `C:\Users\ajaju\Desktop\anirudh-portfolio`
+
+This project lives on your Desktop separately from other workspaces.
+
+## Sections
+
+- Hero with title, bio, and stats
+- About
+- Tech stack & skills
+- GitHub projects
+- Work experience & education
+- Freelancer client reviews
+- Contact links
+
+## Run locally
 
 ```bash
+cd C:\Users\ajaju\Desktop\anirudh-portfolio
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build for production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Deploy (free)
 
-To learn more about Next.js, take a look at the following resources:
+1. Push this folder to a new GitHub repository
+2. Go to [vercel.com](https://vercel.com) and import the repo
+3. Deploy — Vercel auto-detects Next.js
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Alternatively, use [Netlify](https://netlify.com) with the same steps.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Profile links
 
-## Deploy on Vercel
+- GitHub: https://github.com/anirudhjaju
+- Freelancer: https://www.freelancer.com/u/anirudhjaju001
+- LinkedIn: https://linkedin.com/in/anirudhjaju
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Customize
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Edit `src/data/portfolio.ts` to update your bio, projects, skills, and contact info.
